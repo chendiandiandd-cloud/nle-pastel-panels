@@ -1,0 +1,40 @@
+{
+  "size": [
+    1080,
+    1080
+  ],
+  "frames": 450,
+  "fps": 30,
+  "words": [
+    "hello, paws!",
+    "hello, you!",
+    "yum yum!",
+    "hello, you!",
+    "on wheels"
+  ],
+  "name": "彩色几何分屏",
+  "slug": "nle-pastel-panels",
+  "qa": [
+    12,
+    74,
+    121,
+    220,
+    285,
+    400
+  ],
+  "slots": 5,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words",
+    "stamps"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
